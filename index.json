@@ -1,6 +1,6 @@
 {
   "registry": "agentbrain",
-  "updated": "2026-09-26T11:39:46Z",
+  "updated": "2026-09-27T11:51:19Z",
   "addons": [
     {
       "id": "agent-browser",
@@ -379,9 +379,9 @@
     {
       "id": "youtube-digest",
       "name": "YouTube Digest",
-      "version": "0.3.2",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-youtube-digest-v0.3.2/addon-youtube-digest-v0.3.2.zip",
-      "sha256": "353804c0b8db353d716efe983700c8fd6f47f8def9525c1b84418d243abb5a91",
+      "version": "0.3.3",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-youtube-digest-v0.3.3/addon-youtube-digest-v0.3.3.zip",
+      "sha256": "8c0c865fba9df355aca826a1fdc1726a64967970336007f3130552c1d491fc24",
       "privacy": "sends-docs",
       "author": "frontmatters",
       "license": "Apache-2.0",
