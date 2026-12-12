@@ -1,6 +1,6 @@
 {
   "registry": "agentbrain",
-  "updated": "2026-09-27T11:51:19Z",
+  "updated": "2026-12-12T16:23:34Z",
   "addons": [
     {
       "id": "agent-browser",
@@ -30,17 +30,6 @@
       "version": "0.1.1",
       "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-anthropic-skills-v0.1.1/addon-anthropic-skills-v0.1.1.zip",
       "sha256": "d8fe148904a254123a3d1e3d4b90dc63d9eb28cc123040e146a3df96ff5fc713",
-      "privacy": "local",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "requires": []
-    },
-    {
-      "id": "bloop",
-      "name": "Backlog Loop",
-      "version": "0.2.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-bloop-v0.2.0/addon-bloop-v0.2.0.zip",
-      "sha256": "6f169b0bd5929d301fc566c431b6b932c1952aa7054c77358a99c95ea8b5faf8",
       "privacy": "local",
       "author": "frontmatters",
       "license": "Apache-2.0",
@@ -113,17 +102,6 @@
       "requires": []
     },
     {
-      "id": "git-email-guard",
-      "name": "Git Email Guard (pre-commit hook)",
-      "version": "0.1.2",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-git-email-guard-v0.1.2/addon-git-email-guard-v0.1.2.zip",
-      "sha256": "587fb2128aee221035298a576f44c5fe218718699a6f1048bc704308642b008d",
-      "privacy": "local-only",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "requires": []
-    },
-    {
       "id": "goal",
       "name": "Goal",
       "version": "0.1.0",
@@ -143,17 +121,6 @@
       "privacy": "sends-docs",
       "author": "frontmatters",
       "license": "Apache-2.0",
-      "requires": []
-    },
-    {
-      "id": "hallmark",
-      "name": "Hallmark (anti-AI-slop design skill)",
-      "version": "0.1.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-hallmark-v0.1.0/addon-hallmark-v0.1.0.zip",
-      "sha256": "d61f16879f52d78698860d5d273b0b3e69828c4b80195c3327ca43902778b2fc",
-      "privacy": "local",
-      "author": "nutlope",
-      "license": "MIT",
       "requires": []
     },
     {
@@ -208,17 +175,6 @@
       "sha256": "d65e04e13200e908ba923a48c76d5b8d6a98f7cfd6abd33c4f3973d882c253b2",
       "privacy": "local",
       "author": "obeskay",
-      "license": "Apache-2.0",
-      "requires": []
-    },
-    {
-      "id": "pubcheck",
-      "name": "pubcheck",
-      "version": "0.1.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-pubcheck-v0.1.0/addon-pubcheck-v0.1.0.zip",
-      "sha256": "5a243eaedb7e5e215167e96308105eebe8481a27d29a55c41e835b49b15359c6",
-      "privacy": "local",
-      "author": "frontmatters",
       "license": "Apache-2.0",
       "requires": []
     },
@@ -339,17 +295,6 @@
       "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-understand-anything-v0.1.1/addon-understand-anything-v0.1.1.zip",
       "sha256": "ce00b82a4db8b9d5c02c4fe317e5edb2302d6252970c05615e52f15794f8a762",
       "privacy": "sends-all",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "requires": []
-    },
-    {
-      "id": "uxray",
-      "name": "uxray (UI design critique for web, Tauri, macOS and iOS)",
-      "version": "0.1.2",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-uxray-v0.1.2/addon-uxray-v0.1.2.zip",
-      "sha256": "a6c61082a4de2399c409a1cd685ddecda45003ecd3bff2903b2757da15224240",
-      "privacy": "local",
       "author": "frontmatters",
       "license": "Apache-2.0",
       "requires": []
