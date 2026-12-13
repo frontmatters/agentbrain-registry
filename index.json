@@ -1,6 +1,6 @@
 {
   "registry": "agentbrain",
-  "updated": "2026-12-13T18:04:31Z",
+  "updated": "2026-12-13T23:29:08Z",
   "addons": [
     {
       "id": "agent-browser",
@@ -47,9 +47,9 @@
     {
       "id": "anthropic-skills",
       "name": "Anthropic Official Skills",
-      "version": "0.1.2",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-anthropic-skills-v0.1.2/addon-anthropic-skills-v0.1.2.zip",
-      "sha256": "34263fc129ad9ce179572edb42611b93da5ec4e80394114c581eb91e7b6adc5b",
+      "version": "0.1.3",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-anthropic-skills-v0.1.3/addon-anthropic-skills-v0.1.3.zip",
+      "sha256": "b4f8a5a2fa40f64781fbf834fca12b19500f8ebf8791213869c019e34091d63c",
       "privacy": "local",
       "runtime_requires": "",
       "author": "anthropic",
@@ -509,9 +509,9 @@
     {
       "id": "web-interface-guidelines",
       "name": "Web Interface Guidelines (Vercel UI compliance checklist)",
-      "version": "0.1.1",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-web-interface-guidelines-v0.1.1/addon-web-interface-guidelines-v0.1.1.zip",
-      "sha256": "c41f7f91df270f3c34f32625cbcb815b3a5b56166a733ba6aa4debb0709b775a",
+      "version": "0.1.2",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-web-interface-guidelines-v0.1.2/addon-web-interface-guidelines-v0.1.2.zip",
+      "sha256": "30f0633a7941a5897a79e257603c96bd5de6a8a833afff38d4acebe132d8b0f3",
       "privacy": "local",
       "runtime_requires": "",
       "author": "vercel",
