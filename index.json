@@ -1,18 +1,19 @@
 {
   "registry": "agentbrain",
-  "updated": "2026-12-13T10:28:44Z",
+  "updated": "2026-12-13T18:03:33Z",
   "addons": [
     {
       "id": "agent-browser",
       "name": "Agent Browser (browser automation CLI)",
-      "version": "0.27.1",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-agent-browser-v0.27.1/addon-agent-browser-v0.27.1.zip",
-      "sha256": "009f497480d41e84c627816da8dd6da3a46642e578d31462a11c7de3c8f686c0",
+      "version": "0.27.2",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-agent-browser-v0.27.2/addon-agent-browser-v0.27.2.zip",
+      "sha256": "feca129da1f08338072c644d6c3b5ca5b331fa832b2133dd88db278b766e3922",
       "privacy": "sends-all",
-      "runtime_requires": "",
+      "runtime_requires": "node browser",
       "author": "frontmatters",
       "license": "Apache-2.0",
-      "kind": "",
+      "kind": "adapter",
+      "os": "",
       "requires": []
     },
     {
@@ -26,6 +27,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
@@ -39,19 +41,21 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
       "id": "anthropic-skills",
       "name": "Anthropic Official Skills",
-      "version": "0.1.1",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-anthropic-skills-v0.1.1/addon-anthropic-skills-v0.1.1.zip",
-      "sha256": "d8fe148904a254123a3d1e3d4b90dc63d9eb28cc123040e146a3df96ff5fc713",
+      "version": "0.1.2",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-anthropic-skills-v0.1.2/addon-anthropic-skills-v0.1.2.zip",
+      "sha256": "34263fc129ad9ce179572edb42611b93da5ec4e80394114c581eb91e7b6adc5b",
       "privacy": "local",
       "runtime_requires": "",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "kind": "",
+      "author": "anthropic",
+      "license": "NONE",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -65,6 +69,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
@@ -78,6 +83,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -91,6 +97,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -104,6 +111,7 @@
       "author": "ultimate_tagger",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -117,6 +125,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -130,6 +139,7 @@
       "author": "mengto",
       "license": "MIT",
       "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -143,6 +153,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -156,6 +167,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -169,6 +181,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
@@ -182,6 +195,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
@@ -195,6 +209,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -208,6 +223,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -221,6 +237,7 @@
       "author": "nutlope",
       "license": "MIT",
       "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -234,19 +251,21 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
       "id": "impeccable",
       "name": "Impeccable (frontend design skill)",
-      "version": "0.2.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-impeccable-v0.2.0/addon-impeccable-v0.2.0.zip",
-      "sha256": "b59999657338bc164c65946af987584eb7bd6fd24415017cdf36bfbf098b832b",
+      "version": "0.2.1",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-impeccable-v0.2.1/addon-impeccable-v0.2.1.zip",
+      "sha256": "3e1b3f0e7d566986f951765a1b8485dd57c65a6e7ab89fa0f25239dc08729cce",
       "privacy": "local",
       "runtime_requires": "",
       "author": "pbakaus",
       "license": "Apache-2.0",
-      "kind": "",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -260,6 +279,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -273,19 +293,21 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
       "id": "lottie-animator",
       "name": "Lottie Animator (SVG → Lottie motion-graphics generator)",
-      "version": "0.1.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-lottie-animator-v0.1.0/addon-lottie-animator-v0.1.0.zip",
-      "sha256": "d65e04e13200e908ba923a48c76d5b8d6a98f7cfd6abd33c4f3973d882c253b2",
+      "version": "0.1.1",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-lottie-animator-v0.1.1/addon-lottie-animator-v0.1.1.zip",
+      "sha256": "5e3372fc84f17662eb5dafb3031894ea88555e1d4b88ca54c93b963b72a284ea",
       "privacy": "local",
       "runtime_requires": "",
       "author": "obeskay",
-      "license": "Apache-2.0",
-      "kind": "",
+      "license": "MIT",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -299,6 +321,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
@@ -312,19 +335,21 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
       "id": "rea",
       "name": "REA (reverse-engineering MCP and CLI)",
-      "version": "0.1.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-rea-v0.1.0/addon-rea-v0.1.0.zip",
-      "sha256": "eb157ee273d2c1f93808021103035376680d11eff3907074a0abd087da7d84df",
+      "version": "0.1.1",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-rea-v0.1.1/addon-rea-v0.1.1.zip",
+      "sha256": "81db60b29e52331cd353289e8db86d90fad5b82cc7140ae971b5b6f7eb39d3a0",
       "privacy": "sends-all",
       "runtime_requires": "node",
-      "author": "morluto",
-      "license": "MIT",
+      "author": "frontmatters",
+      "license": "Apache-2.0",
       "kind": "adapter",
+      "os": "",
       "requires": []
     },
     {
@@ -338,6 +363,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -351,6 +377,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "macos",
       "requires": []
     },
     {
@@ -364,6 +391,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "any",
       "requires": []
     },
     {
@@ -377,6 +405,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -390,6 +419,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -403,6 +433,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -416,6 +447,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -429,6 +461,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -442,45 +475,49 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "framework",
+      "os": "",
       "requires": []
     },
     {
       "id": "trailofbits-skills",
       "name": "Trail of Bits Security Skills",
-      "version": "0.1.1",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-trailofbits-skills-v0.1.1/addon-trailofbits-skills-v0.1.1.zip",
-      "sha256": "1f6900696220601146705f3a62555837f98fe75caf25816fd5f67a5138a4130c",
+      "version": "0.1.2",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-trailofbits-skills-v0.1.2/addon-trailofbits-skills-v0.1.2.zip",
+      "sha256": "d871e224e26ae16a87dd7dec5dcfc27c35389274496629cfad28752771e33577",
       "privacy": "local",
       "runtime_requires": "",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "kind": "",
+      "author": "trailofbits",
+      "license": "CC-BY-SA-4.0",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
       "id": "understand-anything",
       "name": "Understand Anything",
-      "version": "0.1.1",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-understand-anything-v0.1.1/addon-understand-anything-v0.1.1.zip",
-      "sha256": "ce00b82a4db8b9d5c02c4fe317e5edb2302d6252970c05615e52f15794f8a762",
+      "version": "0.1.2",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-understand-anything-v0.1.2/addon-understand-anything-v0.1.2.zip",
+      "sha256": "577b3b8b52c6b346769a218119f727714085200925edd425f9c625e95b3d67b5",
       "privacy": "sends-all",
       "runtime_requires": "",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "kind": "",
+      "author": "egonex-ai",
+      "license": "MIT",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
       "id": "web-interface-guidelines",
       "name": "Web Interface Guidelines (Vercel UI compliance checklist)",
-      "version": "0.1.0",
-      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-web-interface-guidelines-v0.1.0/addon-web-interface-guidelines-v0.1.0.zip",
-      "sha256": "144e50b92f6b160318a6bbcc9e254ae7e9a91bc6d72d7f9d718869fbfd567d78",
+      "version": "0.1.1",
+      "url": "https://github.com/frontmatters/agentbrain-registry/releases/download/addon-web-interface-guidelines-v0.1.1/addon-web-interface-guidelines-v0.1.1.zip",
+      "sha256": "c41f7f91df270f3c34f32625cbcb815b3a5b56166a733ba6aa4debb0709b775a",
       "privacy": "local",
       "runtime_requires": "",
-      "author": "frontmatters",
-      "license": "Apache-2.0",
-      "kind": "",
+      "author": "vercel",
+      "license": "MIT",
+      "kind": "vendored",
+      "os": "",
       "requires": []
     },
     {
@@ -494,6 +531,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     },
     {
@@ -507,6 +545,7 @@
       "author": "frontmatters",
       "license": "Apache-2.0",
       "kind": "",
+      "os": "",
       "requires": []
     }
   ]
